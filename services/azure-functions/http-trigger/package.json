@@ -1,0 +1,18 @@
+{
+  "name": "cloudweaver-azure-functions",
+  "version": "1.0.0",
+  "description": "CloudWeaver Azure Functions",
+  "author": "CloudWeaver Team",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@azure/identity": "^3.2.4",
+    "@azure/storage-blob": "^12.16.0",
+    "@azure/data-tables": "^13.2.1",
+    "@azure/keyvault-secrets": "^4.7.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.3.1",
+    "@microsoft/azure-functions": "^1.6.1"
+  }
+}

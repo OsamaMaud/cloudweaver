@@ -1,0 +1,33 @@
+# Example Terraform Variables File
+# Copy this file to terraform.tfvars and populate with actual values
+# DO NOT commit terraform.tfvars to version control
+
+environment = "dev"
+project_name = "cloudweaver"
+
+# AWS Configuration
+aws_region              = "us-east-1"
+aws_availability_zones  = ["us-east-1a", "us-east-1b"]
+aws_enable_monitoring   = true
+
+# GCP Configuration
+gcp_project_id = "your-gcp-project-id"
+gcp_region     = "us-central1"
+gcp_zones      = ["us-central1-a", "us-central1-b"]
+
+# Azure Configuration
+azure_subscription_id      = "your-azure-subscription-id"
+azure_location             = "East US"
+azure_resource_group_name  = "cloudweaver-rg"
+
+# Common Configuration
+tags = {
+  "Environment"   = "dev"
+  "Project"       = "cloudweaver"
+  "ManagedBy"     = "Terraform"
+  "CostCenter"    = "engineering"
+}
+
+enable_vpc_flow_logs = true
+enable_encryption    = true
+log_retention_days   = 30

@@ -1,6 +1,7 @@
+.github/copilot-instructions.md
 # Local .terraform directories
 .terraform/
-
+.local
 # .tfstate files
 *.tfstate
 *.tfstate.*
@@ -35,3 +36,4 @@ override.tf.json
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
+

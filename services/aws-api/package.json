@@ -1,0 +1,33 @@
+{
+  "name": "cloudweaver-aws-api",
+  "version": "1.0.0",
+  "description": "CloudWeaver AWS REST API Service",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "docker:build": "docker build -t cloudweaver-aws-api .",
+    "docker:run": "docker run -p 3000:3000 cloudweaver-aws-api"
+  },
+  "keywords": ["aws", "api", "cloudweaver"],
+  "author": "CloudWeaver Team",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "express": "^4.18.2",
+    "aws-sdk": "^2.1400.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.10.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "express-validator": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.0",
+    "eslint": "^8.46.0",
+    "@types/express": "^4.17.17",
+    "supertest": "^6.3.3"
+  }
+}

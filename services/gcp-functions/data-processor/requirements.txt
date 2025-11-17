@@ -1,0 +1,4 @@
+functions-framework==3.3.0
+google-cloud-logging==3.5.0
+google-cloud-pubsub==2.18.4
+python-dotenv==1.0.0
