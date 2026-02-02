@@ -1,4 +1,5 @@
 .github/copilot-instructions.md
+codex-instructions.md
 # Local .terraform directories
 .terraform/
 .local
@@ -37,3 +38,6 @@ override.tf.json
 .terraformrc
 terraform.rc
 
+# Local script secrets
+scripts/setup/.gcp-env
+scripts/env/*.env

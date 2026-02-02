@@ -12,6 +12,11 @@ Initial environment setup and configuration:
 - `configure-azure.sh` — Azure login and configuration
 - `bootstrap-terraform.sh` — Initialize Terraform state
 
+#### GCP configuration expectations
+
+- `configure-gcp.sh` loads a user-managed `scripts/setup/.gcp-env` (ignored via `.gitignore`) that exports `GCLOUD_PROJECT`, `GCLOUD_REGION`, `GCLOUD_ZONE`.
+- The secrets file should be kept out of version control and referenced in `.gitignore`; the script emits a Terraform env loader `scripts/env/.terraform-gcp.env` so Terraform workflows can consume the same values without leaking credentials.
+
 ### `deploy/`
 Deployment automation:
 - `deploy-aws.sh` — Deploy AWS infrastructure
