@@ -40,4 +40,5 @@ terraform.rc
 
 # Local script secrets
 scripts/setup/.gcp-env
+scripts/setup/.aws-env
 scripts/env/*.env
