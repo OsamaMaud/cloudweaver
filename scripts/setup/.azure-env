@@ -1,0 +1,30 @@
+# Azure Configuration for CloudWeaver
+# Add this file to .gitignore to prevent accidental commits of secrets
+# Replace placeholder values with your actual Azure credentials and configuration
+
+# Azure Subscription ID (find with: az account show --query id --output tsv)
+export AZURE_SUBSCRIPTION_ID="00000000-0000-0000-0000-000000000000"
+
+# Azure Tenant ID (find with: az account show --query tenantId --output tsv)
+export AZURE_TENANT_ID="00000000-0000-0000-0000-000000000000"
+
+# Azure Region/Location (e.g., eastus, westus, northeurope, etc.)
+export AZURE_LOCATION="eastus"
+
+# Azure Resource Group name for CloudWeaver
+export AZURE_RESOURCE_GROUP="cloudweaver-rg"
+
+# Terraform Service Principal name
+export TF_SA_NAME="terraform-sa"
+
+# Storage Account name for Terraform state (must be globally unique, 3-24 chars, lowercase alphanumeric)
+# Example: "tfstateabc123xyz"
+export TF_STORAGE_ACCOUNT="tfstateabc123xyz"
+
+# Blob container name for Terraform state
+export TF_CONTAINER_NAME="terraform-state"
+
+# Optional: Service Principal credentials (if using service principal authentication)
+# These are typically set by the configure-azure.sh script
+# export AZURE_CLIENT_ID="<from service principal>"
+# export AZURE_CLIENT_SECRET="<from service principal>"
